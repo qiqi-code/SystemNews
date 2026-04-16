@@ -1,0 +1,25 @@
+{
+  "trailingComma": "none",
+  "jsxSingleQuote": true,
+  "endOfLine": "auto",
+  "printWidth": 100,
+  "tabWidth": 2,
+  "useTabs": false,
+  "semi": true,
+  "singleQuote": true,
+  "proseWrap": "never",
+  "arrowParens": "always",
+  "eslintIntegration": true,
+  "bracketSameLine": false,
+  "htmlWhitespaceSensitivity": "css",
+  "bracketSpacing": true,
+  "singleAttributePerLine": true,
+  "overrides": [
+    {
+      "files": ".prettierrc",
+      "options": {
+        "parser": "json"
+      }
+    }
+  ]
+}

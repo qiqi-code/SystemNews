@@ -1,0 +1,82 @@
+.nav-bar {
+	background-color: white;
+}
+.main {
+	width: 100%;
+	position: absolute;
+	top: 45px;
+	bottom: 50px;
+	left: 0;
+	right: 0;
+	background-color: rgba(247, 248, 250, 1);
+	overflow-y: auto;
+	overflow-x: hidden;
+}
+.tab-bar {
+	position: fixed;
+	left: 0;
+	bottom: 0;
+	right: 0;
+	background-color: white;
+}
+.navBar {
+	position: fixed;
+	width: 100%;
+	top: 0;
+	z-index: 1000;
+	background: #fff;
+
+	:global(.adm-nav-bar-title) {
+		padding: 0 16px;
+	}
+}
+
+.subNav {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	width: 100%;
+	padding: 0 16px;
+
+	span {
+		font-size: 16px;
+		font-weight: 500;
+	}
+}
+
+.main {
+	position: relative;
+	// padding-top: 45px;
+	padding-bottom: 50px;
+	height: 100vh;
+	overflow-y: auto;
+}
+
+.tabBar {
+	position: fixed;
+	bottom: 0;
+	width: 100%;
+	background: #fff;
+	border-top: 1px solid #f5f5f5;
+}
+
+.activeTab {
+	color: #165eff;
+	font-size: 12px;
+}
+
+.inactiveTab {
+	color: #cccccc;
+	font-size: 12px;
+}
+
+.searchIcon {
+	font-size: 20px;
+	color: #333;
+}
+
+.searchPopup {
+	height: 100vh;
+	background: #fff;
+	padding: 16px;
+}

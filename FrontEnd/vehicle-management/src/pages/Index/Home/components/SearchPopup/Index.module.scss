@@ -1,0 +1,105 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #fff;
+  position: relative;
+  padding-bottom: 84px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  border-bottom: 1px solid #f5f5f5;
+
+  .closeIcon {
+    font-size: 20px;
+    color: #999;
+  }
+
+  .title {
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+  }
+
+  .placeholder {
+    width: 20px;
+  }
+}
+
+.content {
+  flex: 1;
+  padding: 24px 16px;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.formItem {
+  margin-bottom: 32px;
+
+  .label {
+    font-size: 15px;
+    color: #333;
+    margin-bottom: 12px;
+  }
+
+  .input {
+    --height: 44px;
+    --font-size: 15px;
+    --color: #333;
+    --placeholder-color: #999;
+    border: none;
+    border-bottom: 1px solid #eee;
+    border-radius: 0;
+  }
+
+  .dateInput,
+  .pickerInput {
+    font-size: 15px;
+    color: #333;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+
+    &:empty::before {
+      content: attr(placeholder);
+      color: #999;
+    }
+  }
+}
+
+.footer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 16px;
+  border-top: 1px solid #f5f5f5;
+  background: #fff;
+
+  :global {
+    .adm-space {
+      --gap: 12px;
+      justify-content: center;
+    }
+
+    .adm-button {
+      height: 44px;
+      font-size: 16px;
+      border-radius: 22px;
+      width: 200px;
+    }
+  }
+
+  .resetBtn {
+    --background-color: #f5f5f5;
+    --text-color: #666;
+    border: none;
+
+    &:active {
+      opacity: 0.8;
+    }
+  }
+}

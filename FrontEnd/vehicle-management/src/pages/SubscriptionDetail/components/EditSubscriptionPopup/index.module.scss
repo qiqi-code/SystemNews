@@ -1,0 +1,79 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 80vh;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid #f0f0f0;
+
+  .closeIcon {
+    font-size: 20px;
+    color: #999;
+  }
+
+  .title {
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+  }
+
+  .placeholder {
+    width: 20px;
+  }
+}
+
+.content {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+}
+
+.formItem {
+  margin-bottom: 16px;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+
+  .label {
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #333;
+
+    .required {
+      color: #ff4d4f;
+      margin-right: 4px;
+    }
+  }
+
+  :global {
+    .adm-text-area {
+      --font-size: 14px;
+      border: 1px solid #f0f0f0;
+      border-radius: 4px;
+      padding: 8px;
+    }
+
+    .adm-input {
+      border: 1px solid #f0f0f0;
+      border-radius: 4px;
+      padding: 8px;
+      font-size: 14px;
+    }
+  }
+}
+
+.footer {
+  padding: 16px;
+  border-top: 1px solid #f0f0f0;
+
+  .confirmBtn {
+    height: 40px;
+    border-radius: 20px;
+  }
+}

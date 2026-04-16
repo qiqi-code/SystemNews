@@ -1,0 +1,171 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border-bottom: 1px solid #f5f5f5;
+
+  .closeIcon {
+    font-size: 18px;
+    color: #999;
+  }
+
+  .title {
+    font-size: 16px;
+    color: #333;
+  }
+
+  .placeholder {
+    width: 18px;
+  }
+}
+
+.content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px 0;
+}
+
+.searchWrapper {
+  padding: 0 16px;
+  margin-bottom: 12px;
+}
+
+.searchBar {
+  --height: 36px;
+  --border-radius: 4px;
+  --background: #f5f5f5;
+  --placeholder-color: #999;
+
+  :global(.adm-search-bar-input-box) {
+    background: #f5f5f5;
+  }
+}
+
+.staffList {
+  flex: 1;
+  overflow-y: auto;
+  padding-bottom: 80px;
+  :global(.adm-list-body) {
+    border: none;
+  }
+}
+
+.staffItem {
+  padding: 12px 16px;
+  font-size: 14px;
+  color: #333;
+
+  :global {
+    .adm-list-item-content {
+      padding: 0;
+    }
+
+    .adm-checkbox {
+      --icon-size: 20px;
+      --font-size: 14px;
+      --gap: 8px;
+      --checked-color: #165dff;
+    }
+  }
+
+  &:active {
+    background: #f5f5f5;
+  }
+}
+
+.footer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 16px;
+  background: #fff;
+  border-top: 1px solid #f5f5f5;
+  z-index: 1;
+}
+
+.confirmBtn {
+  border-radius: 4px;
+}
+
+.departmentTitle {
+  padding: 8px 16px;
+  font-size: 14px;
+  color: #999;
+  background: #f5f5f5;
+}
+
+.staffInfo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  .name {
+    font-size: 14px;
+    color: #333;
+  }
+
+  .no {
+    font-size: 12px;
+    color: #999;
+  }
+}
+
+.departmentHeader {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  background: #f5f5f5;
+  cursor: pointer;
+  user-select: none;
+  border-bottom: 1px solid #fff;
+
+  .deptTitle {
+    display: flex;
+    align-items: center;
+    flex: 1;
+
+    .arrow {
+      font-size: 12px;
+      margin-right: 8px;
+      transition: transform 0.2s;
+      color: #999;
+
+      &.expanded {
+        transform: rotate(180deg);
+      }
+    }
+
+    span {
+      font-size: 14px;
+      color: #666;
+    }
+  }
+
+  .deptCheckbox {
+    margin-right: 12px;
+    margin-left: 0;
+    order: -1;
+  }
+}
+
+.departmentContent {
+  background: #fff;
+}
+
+.userItem {
+  border-bottom: 1px solid #f5f5f5;
+
+  :global(.adm-list-item-content) {
+    padding-left: 0;
+  }
+}

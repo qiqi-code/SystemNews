@@ -1,0 +1,27 @@
+.selector {
+  --font-size: 14px;
+  background: #fff;
+  padding: 8px 12px;
+  font-size: var(--font-size);
+  border-radius: 4px;
+  color: #333;
+  min-height: 48px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.displayText {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  word-break: break-all;
+
+  .name {
+    font-weight: 500;
+  }
+
+  .groups {
+    color: #666;
+    font-size: 12px;
+  }
+}

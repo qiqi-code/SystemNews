@@ -1,0 +1,251 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #f5f5f5;
+}
+
+.previewBtn {
+  color: #1677ff;
+  font-size: 14px;
+}
+
+.form {
+  flex: 1;
+  overflow-y: auto;
+  background: #fff;
+  padding: 12px 0;
+
+  :global {
+    .adm-form-item {
+      padding: 12px 16px;
+      border-bottom: 1px solid #f5f5f5;
+
+      .adm-form-item-label {
+        font-size: 14px;
+        color: #333;
+        width: 80px;
+
+        &::after {
+          content: '';
+        }
+      }
+
+      .adm-input {
+        --font-size: 14px;
+      }
+
+      .adm-text-area {
+        --font-size: 14px;
+      }
+    }
+  }
+}
+
+.footer {
+  display: flex;
+  gap: 12px;
+  padding: 0 16px;
+
+  :global {
+    .adm-button {
+      flex: 1;
+      border-radius: 20px;
+      font-size: 14px;
+      height: 40px;
+    }
+  }
+}
+
+.saveBtn {
+  --background-color: #fff !important;
+  --border-color: #1677ff !important;
+  --text-color: #1677ff !important;
+}
+
+.publishBtn {
+  --background-color: #1677ff !important;
+  --text-color: #fff !important;
+}
+
+.attachments {
+  padding: 12px 0;
+
+  .attachmentItem {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    background: #f5f5f5;
+    border-radius: 4px;
+    margin-bottom: 12px;
+
+    .fileIcon {
+      position: relative;
+      margin-right: 12px;
+      color: #666;
+      font-size: 24px;
+
+      .fileType {
+        position: absolute;
+        bottom: -2px;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 8px;
+        color: #fff;
+        background: #999;
+        padding: 0 2px;
+        border-radius: 2px;
+        line-height: 1.2;
+      }
+    }
+
+    .fileInfo {
+      flex: 1;
+      overflow: hidden;
+
+      .fileName {
+        font-size: 14px;
+        color: #333;
+        margin-bottom: 4px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      .fileSize {
+        font-size: 12px;
+        color: #999;
+      }
+    }
+
+    .deleteBtn {
+      color: #ff4d4f;
+      font-size: 14px;
+      padding: 0 12px;
+    }
+  }
+}
+
+.uploadWrapper {
+  padding: 0 12px;
+}
+
+.uploadBtn {
+  position: relative;
+  display: inline-block;
+
+  .fileInput {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+    z-index: 1;
+  }
+
+  :global {
+    .adm-button {
+      --background-color: #fff;
+      --border-color: #ddd;
+      --text-color: #333;
+      font-size: 14px;
+      height: 32px;
+      padding: 0 16px;
+    }
+  }
+}
+
+.selectedUsers {
+  font-size: 14px;
+  color: #333;
+}
+
+.placeholder {
+  font-size: 14px;
+  color: #999;
+}
+
+.departmentHeader {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  background: #f5f5f5;
+  cursor: pointer;
+  user-select: none;
+  border-bottom: 1px solid #fff;
+
+  .arrow {
+    font-size: 12px;
+    margin-right: 8px;
+    transition: transform 0.2s;
+    color: #999;
+
+    &.expanded {
+      transform: rotate(180deg);
+    }
+  }
+
+  span {
+    font-size: 14px;
+    color: #666;
+  }
+}
+
+.departmentContent {
+  background: #fff;
+}
+
+.userItem {
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.staffInfo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  .name {
+    font-size: 14px;
+    color: #333;
+  }
+
+  .no {
+    font-size: 12px;
+    color: #999;
+  }
+}
+
+.staffList {
+  flex: 1;
+  overflow-y: auto;
+  padding-bottom: 80px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border-bottom: 1px solid #f5f5f5;
+
+  .closeIcon {
+    font-size: 18px;
+    color: #999;
+  }
+
+  .title {
+    font-size: 16px;
+    color: #333;
+  }
+
+  .placeholder {
+    width: 18px;
+  }
+}
+
+.searchWrapper {
+  padding: 0 16px;
+  margin-bottom: 12px;
+}

@@ -1,0 +1,136 @@
+.selector {
+  --font-size: 14px;
+  background: #fff;
+  padding: 8px 12px;
+  font-size: var(--font-size);
+  border-radius: 4px;
+  color: #333;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.selectedUsers {
+  font-size: 14px;
+  color: #333;
+}
+
+.placeholder {
+  font-size: 14px;
+  color: #999;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border-bottom: 1px solid #f5f5f5;
+
+  .closeIcon {
+    font-size: 18px;
+    color: #999;
+  }
+
+  .title {
+    font-size: 16px;
+    color: #333;
+  }
+
+  .placeholder {
+    width: 18px;
+  }
+}
+
+.searchWrapper {
+  padding: 0 16px;
+  margin-bottom: 12px;
+}
+
+.staffList {
+  flex: 1;
+  overflow-y: auto;
+  padding-bottom: 80px;
+}
+
+.departmentHeader {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  background: #f5f5f5;
+  cursor: pointer;
+  user-select: none;
+  border-bottom: 1px solid #fff;
+
+  .deptTitle {
+    display: flex;
+    align-items: center;
+    flex: 1;
+
+    .arrow {
+      font-size: 12px;
+      margin-right: 8px;
+      transition: transform 0.2s;
+      color: #999;
+
+      &.expanded {
+        transform: rotate(180deg);
+      }
+    }
+
+    span {
+      font-size: 14px;
+      color: #666;
+    }
+  }
+
+  .deptCheckbox {
+    margin-right: 12px;
+    margin-left: 0;
+    order: -1;
+  }
+}
+
+.departmentContent {
+  background: #fff;
+}
+
+.userItem {
+  border-bottom: 1px solid #f5f5f5;
+
+  :global(.adm-list-item-content) {
+    padding-left: 0;
+  }
+}
+
+.staffInfo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  .name {
+    font-size: 14px;
+    color: #333;
+  }
+
+  .no {
+    font-size: 12px;
+    color: #999;
+  }
+}
+
+.footer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 16px;
+  background: #fff;
+  border-top: 1px solid #f5f5f5;
+  z-index: 1;
+}

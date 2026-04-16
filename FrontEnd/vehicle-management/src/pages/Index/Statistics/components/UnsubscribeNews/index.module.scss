@@ -1,0 +1,138 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #f5f5f5;
+  overflow: hidden;
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.selectAll {
+  color: #1677ff;
+  font-size: 14px;
+
+  &.selected {
+    color: #999;
+  }
+}
+
+.tabs {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  overflow: hidden;
+
+  :global(.adm-tabs-header) {
+    flex-shrink: 0;
+    border-bottom: 1px solid #f5f5f5;
+  }
+
+  :global(.adm-tabs-content) {
+    flex: 1;
+    overflow: hidden;
+  }
+
+  :global(.adm-tab-content) {
+    height: 100%;
+    overflow: hidden;
+  }
+}
+
+.tabPanel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.searchWrapper {
+  flex-shrink: 0;
+  padding: 12px;
+  background: #fff;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.listWrapper {
+  flex: 1;
+  overflow-y: scroll;
+  padding: 12px;
+  padding-bottom: 80px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.list {
+  :global(.adm-list-body) {
+    background: transparent;
+  }
+
+  :global(.adm-list-item) {
+    margin-bottom: 12px;
+    padding: 12px;
+    background: #fff;
+    border-radius: 8px;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
+.itemContent {
+  .title {
+    font-size: 15px;
+    color: #333;
+    margin-bottom: 4px;
+    word-break: break-word;
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+  }
+
+  .meta {
+    font-size: 13px;
+    color: #999;
+
+    span {
+      margin-right: 8px;
+    }
+  }
+}
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 16px;
+  background: #fff;
+  box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.04);
+  z-index: 100;
+
+  .unsubscribeBtn {
+    --background-color: var(--adm-color-primary);
+    --text-color: #fff;
+    font-size: 16px;
+    height: 44px;
+    border-radius: 22px;
+    font-weight: 400;
+  }
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  color: #999;
+  font-size: 14px;
+
+  span {
+    margin-right: 8px;
+  }
+}

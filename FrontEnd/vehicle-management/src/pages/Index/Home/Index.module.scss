@@ -1,0 +1,210 @@
+// :global {
+//   .adm-list-body-inner {
+//     max-height: 40vh !important;
+//     overflow-y: auto;
+//   }
+// }
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #f5f5f5;
+  overflow: hidden;
+
+  .header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    background: #fff;
+    border-bottom: 1px solid #f5f5f5;
+    background: #ffffff;
+    box-sizing: border-box;
+    border-width: 1px 0px 1px 0px;
+    border-style: solid;
+    border-color: #e9e9e9;
+    flex-shrink: 0;
+
+    .dropdownItem {
+      font-size: 14px;
+      color: #333;
+
+      :global {
+        .adm-dropdown-item {
+          &-title {
+            font-size: 16px;
+            font-weight: 500;
+          }
+        }
+
+        .adm-list {
+          --border-top: none;
+          --border-bottom: none;
+
+          .adm-list-item {
+            padding: 12px 16px;
+            font-size: 15px;
+            color: #333;
+
+            &:active {
+              background: #f5f5f5;
+            }
+
+            &-content {
+              padding: 0;
+            }
+          }
+        }
+
+        .adm-dropdown-item-title-text {
+          max-width: 200px;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+      }
+    }
+    // 新增分隔线样式
+    .divider {
+      width: 1px;
+      height: 21px; // 可以根据实际需要调整高度
+      background-color: #dfdfdf;
+      margin: 0 12px; // 分隔线两侧的间距
+    }
+    .searchBtn {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      color: #666;
+      font-size: 14px;
+
+      .adm-icon {
+        font-size: 16px;
+      }
+    }
+  }
+}
+
+.typeList {
+  padding: 8px 0;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.typeItem {
+  padding: 12px 16px;
+  font-size: 14px;
+  color: #333;
+
+  &.active {
+    color: #165eff;
+    background: #f5f7ff;
+  }
+
+  &:active {
+    background: #f5f5f5;
+  }
+}
+
+.listWrapper {
+  flex: 1;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 12px;
+  padding-bottom: 80px;
+}
+
+.newsList {
+  :global(.adm-list-body) {
+    background: transparent;
+  }
+
+  .newsItem {
+    margin-bottom: 12px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+
+    &:last-child {
+      margin-bottom: 12px;
+    }
+  }
+}
+
+.newsItem {
+  padding: 16px;
+  background: #fff;
+  margin-bottom: 8px;
+  padding: 16px;
+  border-radius: 8px;
+  opacity: 1;
+  background: #ffffff;
+  .title {
+    font-size: 16px;
+    font-weight: normal;
+    margin-bottom: 8px;
+    line-height: 1.4;
+  }
+
+  .content {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 12px;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3; // 添加标准属性
+    overflow: hidden;
+  }
+
+  .imageWrapper {
+    margin: 12px 0;
+
+    img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 4px;
+    }
+  }
+
+  .footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #999;
+    font-size: 12px;
+
+    .publisher {
+      color: #666;
+      margin-right: 12px;
+    }
+  }
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  color: #999;
+  font-size: 14px;
+  margin-bottom: 12px;
+
+  span {
+    margin-right: 8px;
+  }
+}
+
+@keyframes loading {
+  from {
+    transform: rotate(0);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

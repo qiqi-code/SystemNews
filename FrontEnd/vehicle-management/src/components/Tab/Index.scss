@@ -1,0 +1,61 @@
+.tab-icon {
+	width: 21px;
+	height: 12px;
+	position: relative;
+
+	&::before {
+		position: absolute;
+		content: '';
+		width: 12px;
+		height: 12px;
+		top: 0;
+		left: 0;
+		z-index: 1;
+		border-radius: 50%;
+	}
+
+	&::after {
+		position: absolute;
+		content: '';
+		width: 12px;
+		height: 12px;
+		top: 0;
+		left: 9px;
+		border-radius: 50%;
+	}
+}
+
+.tab-icon.blue {
+	&:before {
+		background-color: #165dff;
+	}
+	&:after {
+		background-color: #bedaff;
+	}
+}
+
+.tab-icon.orange {
+	&:before {
+		background-color: #ff7d00;
+	}
+	&:after {
+		background-color: #ffe4ba;
+	}
+}
+.tab-icon.green {
+	&:before {
+		background-color: #00b42a;
+	}
+	&:after {
+		background-color: #aff0b5;
+	}
+}
+
+.tab-icon.purple {
+	&:before {
+		background-color: #722ed1;
+	}
+	&:after {
+		background-color: #ddbef6;
+	}
+}

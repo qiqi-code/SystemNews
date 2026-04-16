@@ -1,0 +1,21 @@
+export default {
+  Home: '/',
+  HomeParam: 'home/:key',
+  Empty: '',
+  NotFound: '*',
+  Workbench: 'workbench',
+  Statistics: 'statistics',
+  NewsDetail: 'news-detail/:id',
+  AdminSettings: 'admin-settings',
+  SubscriptionGrouping: 'subscription-grouping',
+  SubscriptionApproval: 'subscription-approval',
+  AddSubscription: 'add-subscription',
+  NewsList: 'news-list',
+  AddNews: 'add-news',
+  SentNewsPage: 'sent-news-page',
+  SubscriptionDetail: 'subscription-detail/:id',
+  Unsubscribe: 'unsubscribe',
+  SubscriptionApplication: 'subscription-application',
+  SentNewsDetail: 'sent-news-detail',
+  SubscriptionManagement: 'subscription-management'
+};

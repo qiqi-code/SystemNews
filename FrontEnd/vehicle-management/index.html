@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favorite.png" />
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no" />
+    <title>体系快讯</title>
+    <script type="text/javascript" id="willReplace">
+        //公共参数
+        var sessionId = '<#sessionId>'
+        var userId = '<#userId>'
+        var userCode = '<#userCode>'
+        var userName = '<#userName>'
+        var roleId = '<#roleId>'
+        var deptName = '<#deptName>'
+        var deptId = '<#deptId>'
+        var orgId = '<#orgId>'
+        var functions = '<#functions>'
+        sessionId = '7f8831b8-aa48-46a9-b81b-92e18391ccfb'
+        roleId = 'd102c89d-55f3-4865-9d5c-c00b7f47b803'
+        userName = '管理员'
+        userId = '610ce679-47af-4411-ab92-75424bca2acc'
+        deptId = '5bc3a2dc-3bd2-4376-bcc3-5612e28e55fe'
+        deptName = '部门1'
+        userCode = 'admin'
+        orgId = '8911e732-b42a-4556-853f-ad32761bcbee'
+        functions = '[{"key":"AdminSettings","name":"管理员设置","order":1},{ "key": "SubscriptionGrouping", "name": "订阅分组", "order": 1 },{ "key": "SubscriptionApproval", "name": "订阅审批", "order": 1 },{ "key": "AddSubscription", "name": "新增订阅号", "order": 1 },{ "key": "NewsList", "name": "新增快讯", "order": 1 },{ "key": "SentNewsPage", "name": "已发快讯", "order": 1 }]'
+        sessionStorage.setItem('sessionId', sessionId)
+        sessionStorage.setItem('userId', userId)
+        sessionStorage.setItem('userCode', userCode)
+        sessionStorage.setItem('userName', userName)
+        sessionStorage.setItem('roleId', roleId)
+        sessionStorage.setItem('deptName', deptName)
+        sessionStorage.setItem('deptId', deptId)
+        sessionStorage.setItem('orgId', orgId)
+        sessionStorage.setItem('functions', functions)
+    </script>
+</head>
+
+<body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+</body>
+
+</html>

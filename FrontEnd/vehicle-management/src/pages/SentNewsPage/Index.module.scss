@@ -1,0 +1,85 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #f5f5f5;
+}
+
+.addBtn {
+  color: #1677ff;
+  font-size: 14px;
+}
+
+.searchWrapper {
+  padding: 12px;
+  background: #fff;
+}
+.listWrapper {
+  flex: 1;
+  overflow-y: auto;
+}
+.newsList {
+  flex: 1;
+  overflow-y: auto;
+  margin-top: 12px;
+
+  :global(.adm-list-item) {
+    background: #fff;
+    padding: 12px;
+  }
+}
+
+.itemContent {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  .mainInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    .title {
+      font-size: 16px;
+      color: #333;
+      line-height: 1.4;
+    }
+
+    .meta {
+      display: flex;
+      align-items: center;
+      font-size: 13px;
+      color: #999;
+
+      .time {
+        margin-right: 8px;
+      }
+
+      .divider {
+        margin: 0 8px;
+        color: #ddd;
+      }
+
+      .publisher {
+        margin-left: 8px;
+      }
+    }
+  }
+}
+
+.addBtn {
+  color: #1677ff;
+  font-size: 14px;
+}
+
+.loading,
+.loadingFinished {
+  padding: 12px 0;
+  text-align: center;
+  color: #999;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
