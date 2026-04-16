@@ -17,5 +17,6 @@ export default {
   Unsubscribe: 'unsubscribe',
   SubscriptionApplication: 'subscription-application',
   SentNewsDetail: 'sent-news-detail',
-  SubscriptionManagement: 'subscription-management'
+  SubscriptionManagement: 'subscription-management',
+  RankingPage: 'ranking-page'
 };

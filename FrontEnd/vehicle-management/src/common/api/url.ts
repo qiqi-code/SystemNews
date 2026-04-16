@@ -187,6 +187,11 @@ export default {
     // 获取统计数据
     queryStatByPage: (sessionId: string) => `portal/api/snapp/v1/queryStat/${sessionId}`
   },
+  ranking: {
+    // 获取排名数据
+    getRankingData: (sessionId: string) => `portal/api/snapp/v1/ranking/${sessionId}`
+  },
+
   approval: {
     // 获取审批列表
     getApprovalList: (sessionId: string) =>

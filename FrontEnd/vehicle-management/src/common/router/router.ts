@@ -26,7 +26,9 @@ const SubscriptionApplication = lazy(
 );
 const SentNewsDetail = lazy(() => import('@/pages/SentNewsPage/components/NewsDetail'));
 const SubscriptionManagement = lazy(() => import('@/pages/SubscriptionManagement'));
-const router = createHashRouter([
+const RankingPage = lazy(() => import('../../pages/RankingPage.tsx'));
+
+const routes = [
   {
     path: Paths.Home,
     Component: Root,
@@ -117,6 +119,10 @@ const router = createHashRouter([
         path: Paths.SubscriptionManagement,
         Component: SubscriptionManagement,
         loader: Loaders.SubscriptionManagement
+      },
+      {
+        path: Paths.RankingPage,
+        Component: RankingPage
       }
     ]
   },
@@ -124,6 +130,8 @@ const router = createHashRouter([
     path: Paths.NotFound,
     Component: NotFound
   }
-]);
+];
+
+const router = createHashRouter(routes);
 
 export default router;
